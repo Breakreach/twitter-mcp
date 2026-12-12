@@ -1,0 +1,57 @@
+{
+  "name": "@breakreach/twitter-mcp",
+  "version": "0.2.0",
+  "description": "X (Twitter) MCP server: post and schedule tweets with images, a GIF or a video, read the replies and answer them, read post metrics, from Claude, ChatGPT or Cursor.",
+  "keywords": [
+    "twitter mcp",
+    "twitter mcp server",
+    "x mcp",
+    "x mcp server",
+    "mcp server",
+    "model context protocol",
+    "twitter api",
+    "x api",
+    "post a tweet",
+    "schedule tweets",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Breakreach/twitter-mcp",
+  "bugs": "https://github.com/Breakreach/twitter-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breakreach/twitter-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Breakreach (https://www.breakreach.com)",
+  "type": "module",
+  "bin": {
+    "twitter-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "com.breakreach/twitter-mcp",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
