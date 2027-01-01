@@ -7,7 +7,7 @@ export const CONFIG: Config = {
   platform: "x",
   tool: "x",
   label: "X",
-  version: "0.2.0",
+  version: "0.2.1",
   caps: {
     insights: true,
     comments: true,

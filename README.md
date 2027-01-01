@@ -9,6 +9,8 @@ Claude: [post_to_x] Posted. [schedule_x_post] Scheduled for Dec 2, 9:00.
 
 The post goes out through the X API on a connected account. The tools say `x`, the package says `twitter`, because people still search for both.
 
+How this server compares with the other X MCP servers, official or not: [X MCP servers compared](https://www.breakreach.com/mcp/x).
+
 ## Install
 
 The server runs over stdio and needs one environment variable: a Breakreach API key, which is what holds your connected X account. Sign up at [breakreach.com](https://www.breakreach.com), start the trial, connect your X account, then take the key from **Settings → API & MCP**. Breakreach is a paid service: without an active trial or plan the API answers 402.
@@ -35,7 +37,7 @@ claude mcp add twitter --env BREAKREACH_API_KEY=br_your_key -- npx -y @breakreac
 
 **Cursor** — `~/.cursor/mcp.json`, same block as above.
 
-**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers X and 20 other networks behind OAuth. Setup per client: [breakreach.com/agents](https://www.breakreach.com/agents).
+**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers X and 20 other networks behind OAuth. Step by step: [post to X from ChatGPT](https://www.breakreach.com/connect/post-to-x-from-chatgpt), [post to X from Claude](https://www.breakreach.com/connect/post-to-x-from-claude); other clients: [breakreach.com/agents](https://www.breakreach.com/agents).
 
 ## Tools
 

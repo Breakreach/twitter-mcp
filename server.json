@@ -3,8 +3,8 @@
   "name": "com.breakreach/twitter-mcp",
   "title": "X (Twitter) MCP Server",
   "description": "X (Twitter) MCP server: post and schedule tweets, reply to replies, read post metrics.",
-  "version": "0.2.0",
-  "websiteUrl": "https://github.com/Breakreach/twitter-mcp",
+  "version": "0.2.1",
+  "websiteUrl": "https://www.breakreach.com/mcp/x",
   "repository": {
     "url": "https://github.com/Breakreach/twitter-mcp",
     "source": "github"
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "@breakreach/twitter-mcp",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "transport": {
         "type": "stdio"
       },

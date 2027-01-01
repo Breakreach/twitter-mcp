@@ -1,6 +1,6 @@
 {
   "name": "@breakreach/twitter-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "X (Twitter) MCP server: post and schedule tweets with images, a GIF or a video, read the replies and answer them, read post metrics, from Claude, ChatGPT or Cursor.",
   "keywords": [
     "twitter mcp",
@@ -17,7 +17,7 @@
     "chatgpt",
     "cursor"
   ],
-  "homepage": "https://github.com/Breakreach/twitter-mcp",
+  "homepage": "https://www.breakreach.com/mcp/x",
   "bugs": "https://github.com/Breakreach/twitter-mcp/issues",
   "repository": {
     "type": "git",
